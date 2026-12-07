@@ -35,7 +35,7 @@
     </PackageReference>
     <PackageReference Include="HoneyDrunk.Vault" Version="0.8.2" />
     <PackageReference Include="Microsoft.Extensions.Http" Version="11.0.0" />
-    <PackageReference Include="Resend" Version="0.26.0" />
+    <PackageReference Include="Resend" Version="0.29.0" />
     <!-- Keep Resend's transitive dependency aligned with the patched .NET 11 runtime (GHSA-x33c-w48q-qrgc). -->
     <PackageReference Include="Microsoft.AspNetCore.WebUtilities" Version="11.0.0" />
   </ItemGroup>
