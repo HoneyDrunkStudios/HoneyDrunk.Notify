@@ -34,7 +34,7 @@
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
     <PackageReference Include="HoneyDrunk.Vault" Version="0.8.2" />
-    <PackageReference Include="Twilio" Version="8.2.0" />
+    <PackageReference Include="Twilio" Version="8.3.0" />
   </ItemGroup>
 
   <ItemGroup>
