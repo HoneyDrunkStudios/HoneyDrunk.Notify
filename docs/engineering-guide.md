@@ -150,7 +150,7 @@ Contract-only Abstractions projects retain `net10.0` alongside `net11.0` for exi
 ## Functions self-contained deployment package
 
 The Functions release builds a Linux x64 self-contained package with the pinned
-.NET 11.0.100 SDK and `Azure.Functions.Sdk/1.0.1`. The Functions SDK generates an
+.NET 11.0.101 SDK and `Azure.Functions.Sdk/1.0.1`. The Functions SDK generates an
 apphost worker entry point when `SelfContained=true`; no preview roll-forward,
 NativeAOT, trimming, or custom startup command is used. This bundles the GA runtime
 instead of depending on its presence in the Azure worker image.
