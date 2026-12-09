@@ -12,7 +12,7 @@ RUN apt-get -o Acquire::Retries=0 update \
 USER 1654
 WORKDIR /app
 
-FROM mcr.microsoft.com/dotnet/sdk:11.0.100-resolute AS build
+FROM mcr.microsoft.com/dotnet/sdk:11.0.101-resolute AS build
 # Ubuntu 26.04 (Resolute), CVE-2026-109518: bootstrap Ubuntu's APT fix with retries disabled, as Canonical recommends.
 RUN apt-get -o Acquire::Retries=0 update \
     && apt-get -o Acquire::Retries=0 install -y --no-install-recommends --only-upgrade '?source-package(^apt$)' \

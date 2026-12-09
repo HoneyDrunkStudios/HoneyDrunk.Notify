@@ -67,7 +67,7 @@ jobs:
     uses: HoneyDrunkStudios/HoneyDrunk.Actions/.github/workflows/job-dotnet-publish-artifact.yml@d3a8f2f93f53cffd9c6635b825353999ba05a983
     with:
       actions-ref: d3a8f2f93f53cffd9c6635b825353999ba05a983
-      dotnet-version: '11.0.100'
+      dotnet-version: '11.0.101'
       configuration: 'Release'
       runs-on: 'ubuntu-latest'
       project-path: HoneyDrunk.Notify.slnx
